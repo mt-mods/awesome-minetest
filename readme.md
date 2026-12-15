@@ -37,6 +37,7 @@
 
 ## Modding
 
+- [Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) - Optional protection for proprietary Luanti/Minetest mod logic distributed as Lua source.
 ### Testing
 
 - [mineunit](https://github.com/mt-mods/mineunit) Luanti core / engine libraries for regression tests
